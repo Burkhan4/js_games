@@ -1,0 +1,77 @@
+h2 {
+    color: chocolate;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 800px;
+    width: 1400px;
+    border: 2px solid green;
+    margin: 0 auto;
+}
+
+.sircle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: brown;
+    transition: all 0.3s ease-out;
+}
+
+.containerr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 800px;
+    width: 1400px;
+    border: 2px solid green;
+    margin: 0 auto;
+}
+
+.trassa {
+    width: 1400px;
+    height: 390px;
+    background-image: url("./трасса2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+    display: flex;
+    flex-direction: column;
+    padding-top: 250px;
+    position: relative;
+}
+
+.trassa > img {
+    width: 150px;
+    position: relative;
+    left: 0;
+    transition: left 3s linear;
+}
+
+.game-container {
+    position: relative;
+    height: 800px;
+    width: 1400px;
+    border: 2px solid green;
+    margin: 0 auto;
+    overflow: hidden;
+    background-image: url("./trassa.png");
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+    background-position: 0 0;
+}
+
+.car {
+    position: absolute;
+    bottom: 50px;
+    width: 150px;
+    height: auto;
+    transform: rotate(-90deg);
+    transition: left 0.3s ease;
+}
